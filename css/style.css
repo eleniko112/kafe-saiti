@@ -63,3 +63,17 @@ footer {
         padding: 20px;
     }
 }
+.menu article {
+    padding: 15px;
+    margin-top: 15px;
+    border-bottom: 1px solid #dce8e6;
+}
+
+.menu article h3 {
+    color: #087e8b;
+    margin-bottom: 8px;
+}
+
+.menu article p {
+    padding: 3px 0;
+}
